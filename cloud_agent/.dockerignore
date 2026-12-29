@@ -1,0 +1,5 @@
+**/.DS_Store
+**/__pycache__
+**/*.pyc
+front/cloud_agent/node_modules
+.git
